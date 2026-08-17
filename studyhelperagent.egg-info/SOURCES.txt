@@ -1,0 +1,8 @@
+README.md
+main.py
+pyproject.toml
+studyhelperagent.egg-info/PKG-INFO
+studyhelperagent.egg-info/SOURCES.txt
+studyhelperagent.egg-info/dependency_links.txt
+studyhelperagent.egg-info/requires.txt
+studyhelperagent.egg-info/top_level.txt

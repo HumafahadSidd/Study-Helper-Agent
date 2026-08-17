@@ -1,0 +1,168 @@
+Metadata-Version: 2.4
+Name: studyhelperagent
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: openai-agents>=0.0.19
+Requires-Dist: python-dotenv>=1.1.0
+
+# StudyHelperAgent
+
+A powerful AI-powered study assistant that helps students with academic questions, study tips, and text summarization using Google's Gemini AI model.
+
+## 🚀 Features
+
+- **Study Tips**: Get personalized study tips for different subjects (Math, English, Science)
+- **Academic Q&A**: Ask questions and get instant answers on various topics
+- **Text Summarization**: Summarize passages and academic content
+- **AI-Powered**: Built with Google's Gemini 2.0 Flash model for intelligent responses
+- **Easy Integration**: Simple function-based tools for seamless interaction
+
+## 📋 Prerequisites
+
+- Python 3.12 or higher
+- Google Gemini API key
+
+## 🛠️ Installation
+
+1. **Clone the repository**:
+   ```bash
+   git clone <your-repo-url>
+   cd StudyHelperAgent
+   ```
+
+2. **Install dependencies**:
+   ```bash
+   pip install -r requirements.txt
+   ```
+   Or using uv (recommended):
+   ```bash
+   uv sync
+   ```
+
+3. **Set up environment variables**:
+   Create a `.env` file in the project root and add your Gemini API key:
+   ```env
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
+
+## 🔑 Getting Your Gemini API Key
+
+1. Visit [Google AI Studio](https://aistudio.google.com/)
+2. Sign in with your Google account
+3. Navigate to the API keys section
+4. Create a new API key
+5. Copy the key and add it to your `.env` file
+
+## 🚀 Usage
+
+### Basic Usage
+
+Run the main script to see the agent in action:
+
+```bash
+python main.py
+```
+
+### Available Tools
+
+The StudyHelperAgent comes with three main tools:
+
+#### 1. Study Tips (`get_study_tips`)
+Get personalized study tips for different subjects.
+
+```python
+# Example usage
+result = agent.run("Give me study tips for math")
+```
+
+#### 2. Study Helper (`study_helper`)
+A versatile tool that can provide study tips or answer academic questions.
+
+```python
+# Get study tips
+result = agent.run("I need tips for studying English")
+
+# Ask academic questions
+result = agent.run("What is photosynthesis?")
+```
+
+#### 3. Text Summarization (`summarize_passage`)
+Summarize academic passages and content.
+
+```python
+# Summarize a passage
+passage = "Photosynthesis is the process by which green plants make food using sunlight, carbon dioxide, and water. It produces oxygen as a byproduct."
+result = agent.run(f"Summarize this passage: {passage}")
+```
+
+## 🏗️ Project Structure
+
+```
+StudyHelperAgent/
+├── main.py              # Main application file
+├── pyproject.toml       # Project configuration
+├── uv.lock             # Dependency lock file
+├── README.md           # This file
+└── .env                # Environment variables (create this)
+```
+
+## 🔧 Configuration
+
+The application uses the following configuration:
+
+- **Model**: Gemini 2.0 Flash
+- **Base URL**: Google's Generative Language API
+- **Tracing**: Disabled for performance
+
+## 📚 Supported Subjects
+
+Currently supports study tips for:
+- **Mathematics**: Problem-solving strategies and formula understanding
+- **English**: Reading comprehension and writing skills
+- **Science**: Experimental understanding and diagram interpretation
+- **General**: Universal study techniques and time management
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add some amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📝 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## 🆘 Troubleshooting
+
+### Common Issues
+
+1. **API Key Error**: Ensure your `GEMINI_API_KEY` is correctly set in the `.env` file
+2. **Import Errors**: Make sure all dependencies are installed using `uv sync`
+3. **Python Version**: Ensure you're using Python 3.12 or higher
+
+### Getting Help
+
+If you encounter any issues:
+1. Check the [Google AI Studio documentation](https://ai.google.dev/gemini-api/docs/openai)
+2. Verify your API key is valid
+3. Ensure all dependencies are properly installed
+
+## 🔮 Future Enhancements
+
+- [ ] Add support for more subjects
+- [ ] Implement conversation memory
+- [ ] Add file upload capabilities
+- [ ] Create a web interface
+- [ ] Add support for multiple languages
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+**Note**: This project uses the Google Gemini API. Make sure to comply with Google's terms of service and usage policies.
